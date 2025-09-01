@@ -1,0 +1,8 @@
+FROM python:3.10-slim
+
+WORKDIR /app
+COPY train.py .
+
+RUN pip install scikit-learn
+
+CMD ["python", "train.py"]

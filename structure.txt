@@ -1,0 +1,9 @@
+.
+├── app.py
+├── Dockerfile
+├── model.pkl
+├── requirements.txt
+├── structure.txt
+└── train_model.py
+
+1 directory, 6 files
